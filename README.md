@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PDFConversionAPI is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://pdfconversionapi.com/apis.json
+PDFConversionAPI provides a REST API that converts a wide variety of file formats—including Word, Excel, PowerPoint, HTML, images, and CAD files—into PDF. The service offers a single request shape, processes files without retaining them, and supports high‑volume conversions with a simple developer‑friendly interface. It is designed for integration into applications, workflows, and SaaS products that need reliable PDF generation from diverse source documents.
+
+**Areas:** Company · PDF · Conversion · API · Developer
+
+## PDFConversionAPI on APIs.io
+
+Everything profiled for PDFConversionAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pdfconversionapi-com/](https://apis.io/providers/pdfconversionapi-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [PDFConversionAPI Account API](https://apis.io/apis/pdfconversionapi-com/pdfconversionapi-com-account-api/) — Your plan and this month's usage.
+- [PDFConversionAPI Conversions API](https://apis.io/apis/pdfconversionapi-com/pdfconversionapi-com-conversions-api/) — Convert files, and list the conversions on offer.
+- [PDFConversionAPI Service API](https://apis.io/apis/pdfconversionapi-com/pdfconversionapi-com-service-api/) — Whether the API is up.
+- [PDFConversionAPI Stored files API](https://apis.io/apis/pdfconversionapi-com/pdfconversionapi-com-stored-files-api/) — Results kept with `StoreFile=true`: download them, or delete them before their link expires.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [PDFConversionAPI Agentic Access](https://apis.io/agentic-access/pdfconversionapi-com/pdfconversionapi-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ConvertForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-convert-form/)
+- [DocxToPngForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-docx-to-png-form/)
+- [HtmlToPdfForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-html-to-pdf-form/)
+- [HtmlToPngForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-html-to-png-form/)
+- [PdfToImageWatermarkForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-pdf-to-image-watermark-form/)
+- [XlsxToPdfForm](https://apis.io/schemas/pdfconversionapi-com/pdfconversionapi-com-xlsx-to-pdf-form/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pdfconversionapi Com Context](https://apis.io/jsonld/pdfconversionapi-com/pdfconversionapi-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PDFConversionAPI API Rules](https://apis.io/rules/pdfconversionapi-com/pdfconversionapi-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PDFConversionAPI Authentication](https://apis.io/security/pdfconversionapi-com/pdfconversionapi-com-authentication/)
+- [PDFConversionAPI Domain Security](https://apis.io/security/pdfconversionapi-com/pdfconversionapi-com-domain-security/)
+- [PDFConversionAPI Trust Center](https://apis.io/security/pdfconversionapi-com/pdfconversionapi-com-trust-center/)
+- [PDFConversionAPI Vulnerability Disclosure](https://apis.io/security/pdfconversionapi-com/pdfconversionapi-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PDFConversionAPI Plans Pricing](https://apis.io/plans/pdfconversionapi-com/pdfconversionapi-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pdfconversionapi.com)
+- [Documentation](https://pdfconversionapi.com/docs)
+- [API reference](https://pdfconversionapi.com/changelog)
+- [Pricing](https://pdfconversionapi.com/pricing)
+- [Blog](https://pdfconversionapi.com/blog)
+- [Security](https://pdfconversionapi.com/security)
+- [Compliance](https://pdfconversionapi.com/security)
+- [Terms of service](https://pdfconversionapi.com/legal/terms)
+- [Privacy policy](https://pdfconversionapi.com/legal/privacy)
+- [GitHub](https://github.com/pdfconversionapi)
+- [Status](https://pdfconversionapi.com/status)
+
+## API Evangelist rating
+
+**Kin Score 65.9** — strong · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 72.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 61.3 |
+
+**Agent readiness 43.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pdfconversionapi-com/](https://apis.io/providers/pdfconversionapi-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PDFConversionAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pdfconversionapi-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
